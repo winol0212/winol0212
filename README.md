@@ -8,7 +8,7 @@ I'm pursuing my MCA at St. Agnes College (Autonomous), Mangaluru (expected 2027)
 💼 **LinkedIn:** [winol-fernandes](https://www.linkedin.com/in/winol-fernandes-803591349)
 📧 **Email:** winolferns175@gmail.com
 
-> Currently looking for a **data analytics internship**.
+> Currently looking for an **internship**.
 
 ---
 
