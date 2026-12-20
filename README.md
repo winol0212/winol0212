@@ -1,16 +1,46 @@
-## Hi there 👋
+# Hi, I'm Winol Fernandes 👋
 
-<!--
-**winol0212/winol0212** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**MCA student · Data Analytics & Full-Stack Developer · Mangaluru, Karnataka**
 
-Here are some ideas to get you started:
+I'm pursuing my MCA at St. Agnes College (Autonomous), Mangaluru (expected 2027), with a BCA background from St. Aloysius College (Autonomous). I build data-driven web applications — from analytics dashboards to full-stack platforms with live demos you can try right now.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌐 **Portfolio:** [winol0212.github.io](https://winol0212.github.io/)
+💼 **LinkedIn:** [winol-fernandes](https://www.linkedin.com/in/winol-fernandes-803591349)
+📧 **Email:** winolferns175@gmail.com
+
+> Currently looking for a **data analytics internship**.
+
+---
+
+## 🚀 Featured Projects (all with live demos)
+
+| Project | What it is | Tech | Links |
+|---|---|---|---|
+| 🍔 **FoodFleet** | Food delivery platform with customer, restaurant-owner and admin roles, video hero, dish discovery, cart & order tracking | Flask · SQLAlchemy · SQLite · Chart.js | [Live demo](https://foodfleet-0ere.onrender.com) · [Code](https://github.com/winol0212/FoodFleet) |
+| ✈️ **SkyBook** | Flight booking system with seat booking, ticket management and loyalty-points tiers | Flask · Python · MySQL | [Live demo](https://skybook-10o5.onrender.com) · [Code](https://github.com/winol0212/Skybook) |
+| 🎓 **Campus Notes** | Academic resource platform with AI study tools, exam prep, timetable alerts and analytics | Flask · SQLAlchemy · SQLite | [Live demo](https://campusnotes-p0ix.onrender.com) · [Code](https://github.com/winol0212/CampusNotes) |
+| 📊 **Evofy** | Analytics dashboard with charts and data visualisation | React · Material UI · ApexCharts | [Live demo](https://evofy-winol.vercel.app) · [Code](https://github.com/winol0212/EVOFY) |
+
+*Note: demos on free hosting may take up to a minute to wake up on first open.*
+
+---
+
+## 🛠️ Skills
+
+- **Data & Analytics:** Python, SQL, Tableau, Excel, data analysis & visualisation
+- **Programming:** Python, Java, C, C#, R
+- **Web:** HTML, CSS, JavaScript, Bootstrap, Flask, React
+- **Tools:** VS Code, Git & GitHub, MS Office
+
+## 🎓 Education
+
+- **MCA** — St. Agnes College (Autonomous), Mangaluru *(expected 2027)*
+- **BCA** — St. Aloysius College (Autonomous), Mangaluru *(2025, CGPA 7.66)*
+
+## 🌍 Languages
+
+English · Kannada · Hindi · Konkani · Tulu
+
+---
+
+⭐ Thanks for visiting — feel free to explore the live demos above or connect on [LinkedIn](https://www.linkedin.com/in/winol-fernandes-803591349).
