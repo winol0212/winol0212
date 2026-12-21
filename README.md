@@ -16,7 +16,7 @@ I'm pursuing my MCA at St. Agnes College (Autonomous), Mangaluru (expected 2027)
 
 | Project | What it is | Tech | Links |
 |---|---|---|---|
-| 🍔 **FoodFleet** | Food delivery platform with customer, restaurant-owner and admin roles, video hero, dish discovery, cart & order tracking | Flask · SQLAlchemy · SQLite · Chart.js | [Live demo](https://foodfleet-0ere.onrender.com) · [Code](https://github.com/winol0212/FoodFleet) |
+| 🍔 **FoodFleet** | Food delivery platform with customer, restaurant-owner and admin roles — live map order tracking with delivery partner & ETA, dish photos with customization, favourites & recommendations, owner analytics with CSV export, saved addresses, dark mode & PWA | Flask · SQLAlchemy · SQLite · Chart.js | [Live demo](https://foodfleet-0ere.onrender.com) · [Code](https://github.com/winol0212/FoodFleet) |
 | ✈️ **SkyBook** | Flight booking system with seat booking, ticket management and loyalty-points tiers | Flask · Python · MySQL | [Live demo](https://skybook-10o5.onrender.com) · [Code](https://github.com/winol0212/Skybook) |
 | 🎓 **Campus Notes** | Academic resource platform with AI study tools, exam prep, timetable alerts and analytics | Flask · SQLAlchemy · SQLite | [Live demo](https://campusnotes-p0ix.onrender.com) · [Code](https://github.com/winol0212/CampusNotes) |
 | 🎉 **Evofy** | Event management system — events, listings, users/attendees dashboard | React · Material UI · ApexCharts | [Live demo](https://evofy-winol.vercel.app) · [Code](https://github.com/winol0212/EVOFY) |
